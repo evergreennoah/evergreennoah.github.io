@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 - DLQT YouTube Upload</title>
+<style>body{font-family:sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222}h2{margin-top:28px}</style>
+</head>
+<body>
+<h1>개인정보처리방침</h1>
+<p>시행일: 2026년 12월 15일</p>
+
+<h2>1. 이용 목적</h2>
+<p>DLQT YouTube Upload(이하 "프로그램")는 운영자 본인이 제작한 영상을 운영자 본인의 유튜브 채널에 업로드하기 위해 Google 계정 인증(OAuth)과 YouTube Data API를 사용합니다.</p>
+
+<h2>2. 접근하는 정보</h2>
+<p>프로그램은 운영자가 허용한 범위 안에서 유튜브 채널에 영상을 올리고, 제목·설명·태그·공개 설정을 지정하고, 재생목록에 추가하는 데 필요한 권한만 사용합니다. 그 밖의 Google 계정 정보는 읽거나 수집하지 않습니다.</p>
+
+<h2>3. 저장과 보관</h2>
+<p>인증 정보(토큰)는 운영자 본인의 기기 안에만 저장됩니다. 프로그램은 별도의 서버를 운영하지 않으며, 어떤 정보도 외부 서버로 전송하거나 보관하지 않습니다.</p>
+
+<h2>4. 제3자 제공</h2>
+<p>수집하는 개인정보가 없으므로 제3자에게 제공하거나 판매하지 않습니다.</p>
+
+<h2>5. Google API 정책 준수</h2>
+<p>프로그램이 Google API로부터 받은 정보의 사용은 Google API 서비스 사용자 데이터 정책(제한적 사용 요건 포함)을 따릅니다.</p>
+
+<h2>6. 권한 철회</h2>
+<p>Google 계정의 보안 설정에서 "타사 앱 및 서비스" 메뉴를 통해 언제든지 이 프로그램의 접근 권한을 철회할 수 있습니다.</p>
+
+<h2>7. 문의</h2>
+<p>necc9191@gmail.com</p>
+
+<hr>
+<p><small>Privacy Policy (English summary): This personal tool uses Google OAuth and the YouTube Data API only to upload the owner's own videos to the owner's own YouTube channel. Tokens are stored only on the owner's device. No data is sent to any other server, collected, sold, or shared. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time in Google Account settings.</small></p>
+<p><a href="index.html">처음으로</a></p>
+</body>
+</html>
